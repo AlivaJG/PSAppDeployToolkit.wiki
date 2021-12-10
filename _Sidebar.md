@@ -3,7 +3,6 @@
   - [Features](home#features)
   - [System Requirements and Support](home#system-requirements-and-support)
   - [Licensing](home#licensing)
-  - [Donations](home#donations)
 - [Toolkit Functionality](toolkit-functionality)
   - [User Interface](toolkit-functionality#user-interface)
   - [Functions/Logic](toolkit-functionality#functionslogic)
